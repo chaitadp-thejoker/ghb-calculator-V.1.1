@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Sarabun", ui-sans-serif, system-ui, sans-serif;
+  --color-ghb-blue: #002d6b;
+  --color-ghb-deep: #001a41;
+  --color-ghb-orange: #fe5000;
+  --color-bg-light: #f6f7f8;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-light font-sans text-slate-800;
+  }
+}
+
+.ios-shadow {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+}
+
+.btn-gradient-orange {
+  background: linear-gradient(to bottom, #fe5000 0%, #e64900 100%);
+  box-shadow: 0 4px 0px #c2410c, 0 10px 15px -3px rgba(254, 80, 0, 0.3);
+}
+
+.btn-gradient-orange:active {
+  box-shadow: 0 2px 0px #c2410c, 0 4px 6px -1px rgba(254, 80, 0, 0.2);
+  transform: translateY(2px);
+}
+
+.banner-gradient {
+  background: linear-gradient(135deg, #fe5000 0%, #e64900 100%);
+}
+
+.banner-gradient-premium {
+  background: linear-gradient(135deg, #e64900 0%, #cc4100 100%);
+}
